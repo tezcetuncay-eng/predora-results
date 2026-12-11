@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-10T19:51:46.365Z",
+  "generatedAt": "2026-12-11T10:23:23.056Z",
   "attribution": [
     "Data: OpenLigaDB (ODbL 1.0), https://www.openligadb.de/lizenz; OpenLigaDB subset available under https://opendatacommons.org/licenses/odbl/1-0/",
     "Football data provided by the Football-Data.org API, https://www.football-data.org/about. Predora application delivery; no independent open-data licence asserted for this subset."
@@ -9,25 +9,31 @@
     {
       "league": "en.1",
       "status": "ok",
-      "checkedAt": "2026-12-10T19:51:46.365Z",
+      "checkedAt": "2026-12-11T10:23:23.056Z",
       "rejected": 0
     },
     {
       "league": "de.1",
       "status": "ok",
-      "checkedAt": "2026-12-10T19:51:46.365Z",
+      "checkedAt": "2026-12-11T10:23:23.056Z",
+      "rejected": 0
+    },
+    {
+      "league": "es.1",
+      "status": "ok",
+      "checkedAt": "2026-12-11T10:23:23.056Z",
       "rejected": 0
     },
     {
       "league": "it.1",
       "status": "ok",
-      "checkedAt": "2026-12-10T19:51:46.365Z",
+      "checkedAt": "2026-12-11T10:23:23.056Z",
       "rejected": 0
     },
     {
       "league": "fr.1",
       "status": "ok",
-      "checkedAt": "2026-12-10T19:51:46.365Z",
+      "checkedAt": "2026-12-11T10:23:23.056Z",
       "rejected": 0
     }
   ],
@@ -41,7 +47,7 @@
         1,
         3
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "83257",
@@ -52,7 +58,39 @@
         3,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "83264",
+      "identity": "7a96c2fca31f4a12016dfdfd0b020619a824f646b98a14d2034fa2697ef1d25e",
+      "source": "openligadb",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "83265",
+      "identity": "c9e9b99a945f4e1b07e4b32897ce59ce95777e47961b5adaa23c0a43028cbc26",
+      "source": "openligadb",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "83268",
+      "identity": "6829b06a1f2013d3db5040421b47538f9c49b6000ea29d698c4b6f924436630c",
+      "source": "openligadb",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "83272",
+      "identity": "61b1219169589f5063b62bf8d32ce4a5d7fb37fb47c39c770d79a9cb6d24cfc0",
+      "source": "openligadb",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "86652",
@@ -63,7 +101,7 @@
         2,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "86653",
@@ -74,7 +112,7 @@
         2,
         0
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "86658",
@@ -85,7 +123,7 @@
         1,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "86659",
@@ -96,7 +134,7 @@
         0,
         2
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "86664",
@@ -107,7 +145,23 @@
         2,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "86677",
+      "identity": "6095c0efe845f6155c379af0fccbdab782ac6cb5dbe89a0991a871d37070e7e1",
+      "source": "openligadb",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "fd:558490",
+      "identity": "50003d8c796309443526ffe36e26af234194cc3ea4ef82d12763f06bcbb722a5",
+      "source": "football-data.org",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "fd:558507",
@@ -118,7 +172,7 @@
         2,
         0
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "fd:558508",
@@ -129,7 +183,23 @@
         0,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "fd:559596",
+      "identity": "392acd21a4c05b67f7eccbfc950001039a8502ebe3a76324b225fca9482e7f6b",
+      "source": "football-data.org",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "fd:559598",
+      "identity": "aa190d2cf9aef6a7707f9c2448526f85bc651c5b6eb98f8b5b4cbeff20e2a454",
+      "source": "football-data.org",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "fd:559604",
@@ -140,7 +210,7 @@
         2,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "fd:559605",
@@ -151,7 +221,7 @@
         0,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "fd:559606",
@@ -162,7 +232,7 @@
         1,
         1
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     },
     {
       "id": "fd:559611",
@@ -173,7 +243,23 @@
         0,
         0
       ],
-      "checkedAt": "2026-12-10T19:51:46.365Z"
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "fd:564784",
+      "identity": "f179a8a8f7b5e2e41a041b35ac517b1450584d03428d1d4ea3da3635b3c130af",
+      "source": "football-data.org",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
+    },
+    {
+      "id": "fd:564785",
+      "identity": "924d3056fbcfe19f76bf1ac82c95b237add9878bf94f8faa857feeed601c7a2e",
+      "source": "football-data.org",
+      "status": "pending",
+      "score": null,
+      "checkedAt": "2026-12-11T10:23:23.056Z"
     }
   ]
 }
