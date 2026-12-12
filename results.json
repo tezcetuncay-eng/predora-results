@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T10:23:23.056Z",
+  "generatedAt": "2026-12-12T05:57:57.953Z",
   "attribution": [
     "Data: OpenLigaDB (ODbL 1.0), https://www.openligadb.de/lizenz; OpenLigaDB subset available under https://opendatacommons.org/licenses/odbl/1-0/",
     "Football data provided by the Football-Data.org API, https://www.football-data.org/about. Predora application delivery; no independent open-data licence asserted for this subset."
@@ -9,31 +9,31 @@
     {
       "league": "en.1",
       "status": "ok",
-      "checkedAt": "2026-12-11T10:23:23.056Z",
+      "checkedAt": "2026-12-12T05:57:57.953Z",
       "rejected": 0
     },
     {
       "league": "de.1",
       "status": "ok",
-      "checkedAt": "2026-12-11T10:23:23.056Z",
+      "checkedAt": "2026-12-12T05:57:57.953Z",
       "rejected": 0
     },
     {
       "league": "es.1",
       "status": "ok",
-      "checkedAt": "2026-12-11T10:23:23.056Z",
+      "checkedAt": "2026-12-12T05:57:57.953Z",
       "rejected": 0
     },
     {
       "league": "it.1",
       "status": "ok",
-      "checkedAt": "2026-12-11T10:23:23.056Z",
+      "checkedAt": "2026-12-12T05:57:57.953Z",
       "rejected": 0
     },
     {
       "league": "fr.1",
       "status": "ok",
-      "checkedAt": "2026-12-11T10:23:23.056Z",
+      "checkedAt": "2026-12-12T05:57:57.953Z",
       "rejected": 0
     }
   ],
@@ -47,7 +47,7 @@
         1,
         3
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "83257",
@@ -58,7 +58,7 @@
         3,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "83264",
@@ -66,7 +66,7 @@
       "source": "openligadb",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "83265",
@@ -74,7 +74,7 @@
       "source": "openligadb",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "83268",
@@ -82,7 +82,7 @@
       "source": "openligadb",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "83272",
@@ -90,7 +90,7 @@
       "source": "openligadb",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "86652",
@@ -101,7 +101,7 @@
         2,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "86653",
@@ -112,7 +112,7 @@
         2,
         0
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "86658",
@@ -123,7 +123,7 @@
         1,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "86659",
@@ -134,7 +134,7 @@
         0,
         2
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "86664",
@@ -145,7 +145,7 @@
         2,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "86677",
@@ -153,7 +153,7 @@
       "source": "openligadb",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:558490",
@@ -161,7 +161,7 @@
       "source": "football-data.org",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:558507",
@@ -172,7 +172,7 @@
         2,
         0
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:558508",
@@ -183,7 +183,7 @@
         0,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:559596",
@@ -191,7 +191,7 @@
       "source": "football-data.org",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:559598",
@@ -199,7 +199,7 @@
       "source": "football-data.org",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:559604",
@@ -210,7 +210,7 @@
         2,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:559605",
@@ -221,7 +221,7 @@
         0,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:559606",
@@ -232,7 +232,7 @@
         1,
         1
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:559611",
@@ -243,7 +243,7 @@
         0,
         0
       ],
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:564784",
@@ -251,7 +251,7 @@
       "source": "football-data.org",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     },
     {
       "id": "fd:564785",
@@ -259,7 +259,7 @@
       "source": "football-data.org",
       "status": "pending",
       "score": null,
-      "checkedAt": "2026-12-11T10:23:23.056Z"
+      "checkedAt": "2026-12-12T05:57:57.953Z"
     }
   ]
 }
